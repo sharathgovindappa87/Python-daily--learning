@@ -143,7 +143,7 @@ print(fruits.index("Mango"))
 
 
 
-7. Built-in Functions Used with Tuples
+#7. Built-in Functions Used with Tuples
 #Python provides several built-in functions that work with tuples.
 #Function	
 #len()	Returns the number of elements
